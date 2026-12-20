@@ -36,13 +36,13 @@ issues = "https://github.com/petermcd/CyberArk-TPC-Plugin-Validator/issues"
 [dependency-groups]
 dev = [
     "pygments>=2.21.0", # Minimum version to resolve security issue
-    "pytest>=9.1.1",
+    "pytest>=9.2.0",
     "pytest-cov>=7.1.0",
 ]
 lint = [
-    "ruff>=0.16.8",
+    "ruff>=0.17.8",
     "troml>=0.4.1",
-    "ty>=0.0.82",
+    "ty>=1.5.0",
 ]
 
 [project.scripts]
