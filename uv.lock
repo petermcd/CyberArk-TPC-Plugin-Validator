@@ -86,16 +86,16 @@ wheels = [
 
 [[package]]
 name = "cyberark-tpc-plugin-parser"
-version = "0.4.4"
+version = "1.0.0"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/7a/0d/d68f712dc916da07978c5a8e3e9d55678da0ce98902c12a350cbfed8d7fa/cyberark_tpc_plugin_parser-0.4.4.tar.gz", hash = "sha256:3615e90a4391b4046d062a82c574548e3db2af295e85ef6d4ea0572605281374", size = 8793, upload-time = "2026-09-29T22:22:19.471Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/25/83/d6bd1c4fba13b18521154218e62b1dfe964fd1f63615d9fc6ee4fa70aba0/cyberark_tpc_plugin_parser-1.0.0.tar.gz", hash = "sha256:f643eccfbba5dcc6d61502c9595bb7e585e4670d9a251f88508ff217052af7c7", size = 9099, upload-time = "2026-12-20T19:56:15.462Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/0f/e9/202e464c9c83cd9683a3b8e01968a593ae9bee8b10f9ec9c25d53308ca24/cyberark_tpc_plugin_parser-0.4.4-py3-none-any.whl", hash = "sha256:31a4c4c26d4b2580c7d29e9a615ea3328be85123df625ec503181aaa3b4a0dba", size = 12242, upload-time = "2026-09-29T22:22:18.181Z" },
+    { url = "https://files.pythonhosted.org/packages/5b/21/dba53e49f2ff150930cb56928752cdbec489a9b2941af83a87cb3ba07d44/cyberark_tpc_plugin_parser-1.0.0-py3-none-any.whl", hash = "sha256:0400745054485979afc01e3f17bc1b2e8bac2707d5f24e45cdbbdcb3074c1714", size = 12782, upload-time = "2026-12-20T19:56:14.293Z" },
 ]
 
 [[package]]
 name = "cyberark-tpc-plugin-validator"
-version = "1.2.4"
+version = "1.2.5"
 source = { editable = "." }
 dependencies = [
     { name = "cyberark-tpc-plugin-parser" },
@@ -114,7 +114,7 @@ lint = [
 ]
 
 [package.metadata]
-requires-dist = [{ name = "cyberark-tpc-plugin-parser", specifier = ">=0.4.4" }]
+requires-dist = [{ name = "cyberark-tpc-plugin-parser", specifier = ">=1.0.0" }]
 
 [package.metadata.requires-dev]
 dev = [
